@@ -15,6 +15,9 @@
     href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .about-grid.about-grid-no-photo { grid-template-columns: minmax(0, 1fr); }
+  </style>
 </head>
 
 <body>
@@ -77,14 +80,7 @@
       <div class="container">
         <div class="eyebrow reveal">Chi sono</div>
         <h2 class="section-title reveal">Da Palermo, con la passione per il funzionamento delle cose</h2>
-        <div class="about-grid">
-          <div class="about-photo-wrap reveal">
-            <div class="about-photo-frame">
-                <img class="about-photo" src="foto_salvatore.png" alt="Ritratto di Salvatore Isca">
-              <span class="corner tl"></span>
-              <span class="corner br"></span>
-            </div>
-          </div>
+        <div class="about-grid about-grid-no-photo">
           <div class="about-text reveal">
             <p><strong>Perito informatico</strong> appassionato di sviluppo web e progettazione di database relazionali.
               Ambisco a mettere in pratica le mie competenze tecniche in un ambiente stimolante, con un forte focus
@@ -317,3 +313,4 @@
 </body>
 
 </html>
+
